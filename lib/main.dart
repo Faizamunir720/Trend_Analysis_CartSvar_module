@@ -20,7 +20,7 @@ class TrendAnalysisModule extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Trend Analysis Module"),
+        title: const Text("Module"),
         actions: [
           IconButton(
             icon: const Icon(Icons.notifications),
